@@ -13,7 +13,8 @@ displayName = "EarlyToBed"
 description = "A few items to make very early game a bit easier to play."
 authors = "Pintér Gábor <pinter.gabor@gmx.at>"
 displayURL = "https://pintergabor.eu/en/minecraft/mods/earlytobed/"
-logoFile = "eu.pintergabor.earlytobed.icon.png"
+iconFile = "${mod_group}.icon.png"
+bannerFile = "${mod_group}.icon.png"
 
 # Mixins.
 [[mixins]]
