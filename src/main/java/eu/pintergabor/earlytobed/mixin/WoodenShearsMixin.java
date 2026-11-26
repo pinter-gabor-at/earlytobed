@@ -1,6 +1,5 @@
 package eu.pintergabor.earlytobed.mixin;
 
-
 import static eu.pintergabor.earlytobed.item.ModItems.WOODEN_SHEARS_ITEM;
 
 import org.jspecify.annotations.NonNull;
@@ -35,8 +34,8 @@ public abstract class WoodenShearsMixin {
 		@NonNull Player player, @NonNull InteractionHand hand,
 		CallbackInfoReturnable<InteractionResult> cir
 	) {
-		Sheep that = (Sheep) (Object) this;
-		ItemStack itemStack = player.getItemInHand(hand);
+		final Sheep that = (Sheep) (Object) this;
+		final ItemStack itemStack = player.getItemInHand(hand);
 		if (itemStack.is(WOODEN_SHEARS_ITEM)) {
 			if (that.level() instanceof ServerLevel serverLevel && that.readyForShearing()) {
 				that.shear(serverLevel, SoundSource.PLAYERS, itemStack);
