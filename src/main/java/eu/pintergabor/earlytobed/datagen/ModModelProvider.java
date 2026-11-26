@@ -1,7 +1,8 @@
-package eu.pintergabor.earlytobed.item;
+package eu.pintergabor.earlytobed.datagen;
 
 import static net.minecraft.client.data.models.model.ModelTemplates.FLAT_ITEM;
 
+import eu.pintergabor.earlytobed.item.ModItems;
 import org.jspecify.annotations.NonNull;
 
 import net.minecraft.client.data.models.BlockModelGenerators;
