@@ -1,16 +1,21 @@
-package eu.pintergabor.earlytobed.item;
+package eu.pintergabor.earlytobed.datagen;
 
-import net.minecraft.core.HolderLookup;
+import eu.pintergabor.earlytobed.item.ModItems;
+import net.minecraft.advancements.Advancement;
 import net.minecraft.data.recipes.RecipeCategory;
-import net.minecraft.data.recipes.RecipeOutput;
 import net.minecraft.data.recipes.RecipeProvider;
+import net.minecraft.data.worldgen.BootstrapContext;
 import net.minecraft.tags.ItemTags;
+import net.minecraft.world.item.crafting.Recipe;
 
 
 public final class ModRecipeGenerator extends RecipeProvider {
 
-	 public ModRecipeGenerator(HolderLookup.Provider registries, RecipeOutput output) {
-		super(registries, output);
+	public ModRecipeGenerator(
+		final BootstrapContext<Recipe<?>> recipes,
+		final BootstrapContext<Advancement> advancements
+	) {
+		super(recipes, advancements);
 	}
 
 	/**
